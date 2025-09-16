@@ -1,0 +1,36 @@
+Body{
+    background-color: rgba(88, 58, 83, 0.288);
+    padding: 0px;
+    margin: 0px;
+    
+
+}
+table{
+    border: 2px gold ;
+    padding:8px;
+    width: 350px;
+    margin: 20px auto;
+    font-family:sans-serif ;
+    color: black;
+    box-sizing: 0 0 10px;
+    border-collapse: 
+}
+tr,th,td{
+    border: 2px skyblue;
+}
+th{
+    background-color: brown;
+    padding: 10px;
+}
+td{
+    background-color: rgba(243, 240, 255, 0.603);
+    padding: 10px;
+}
+body{
+    padding: 100px;
+
+}
+    table,tr,td,th{
+        border: 2px black;
+        border-collapse: collapse;
+    }
